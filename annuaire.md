@@ -1,3 +1,3 @@
-Annuaire des étudiants
+Premier annuaire des étudiants
 Bibliothèque des étudiants
 Espace informatique des étudiants
